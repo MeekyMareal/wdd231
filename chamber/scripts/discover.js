@@ -21,11 +21,10 @@ function displayPlaces(placesCard) {
 
     for (let i = 0; i < placesCard.length; i++) {
         const placeDetails = placesCard[i];
-        let priority = "auto";
-        if (i === 0) {
-            priority = "high";
+        let priority = "";
+        if (placeDetails === 0) {
+            priority = 'fetchpriority="high"';
         }
-        
         container.innerHTML += `
             <section class="place-card">
                 <h2>${placeDetails.name}</h2>
@@ -33,7 +32,7 @@ function displayPlaces(placesCard) {
                 <p class="description">${placeDetails.description}</p>
                 <address>${placeDetails.address}</address>
                 <p class="cost"><strong>Cost:</strong> ${placeDetails.cost}</p>
-                <figure><img src="${placeDetails.image}" width="400" height="300" alt="${placeDetails.name}" fetchpriority="${priority}"></figure>
+                <figure><img src="${placeDetails.image}" width="400" height="300" alt="${placeDetails.name}" ${priority}></figure>
             </section>
         `;
     }

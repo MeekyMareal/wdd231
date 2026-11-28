@@ -22,7 +22,7 @@ function displayPlaces(placesCard) {
     for (let i = 0; i < placesCard.length; i++) {
         const placeDetails = placesCard[i];
         let priority = "";
-        if (placeDetails === 0) {
+        if (i === 0) {
             priority = 'fetchpriority="high"';
         }
         container.innerHTML += `

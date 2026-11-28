@@ -355,8 +355,7 @@ h1 {
         "photograph"
         "description"
         "location"
-        "category"
-        "cost";
+        "learn";
         max-width: 400px;
 }
 
@@ -376,13 +375,8 @@ h1 {
     grid-area: photograph;
 }
 
-.category {
-    grid-area: category;
-    padding: 0.5rem;
-}
-
-.cost {
-    grid-area: cost;
+#place section button {
+    grid-area: learn;
     padding: 0.5rem;
 }
 

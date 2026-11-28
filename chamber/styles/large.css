@@ -67,14 +67,12 @@
 
 @media only screen and (min-width: 64rem) {
     .place-card {
-        display: grid;
-        grid-template-areas:
-            "name"
-            "photograph"
-            "category"
-            "cost"
-            "description"
-            "location";
+    grid-template-areas:
+        "name"
+        "photograph"
+        "description"
+        "location"
+        "learn";
         max-width: 400px;
         max-height: fit-content;
     }

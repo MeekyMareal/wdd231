@@ -10,7 +10,7 @@ hamButton.addEventListener('click', () => {
 const np = document.querySelector('#np');
 const bronze = document.querySelector('#bronze');
 const silver = document.querySelector('#silver');
-const gold = document.querySelector('#gold');
+const gold = document.querySelector('#gold'); 
 
 const npDialog = document.querySelector('#np-dialog');
 const bronzeDialog = document.querySelector('#bronze-dialog');

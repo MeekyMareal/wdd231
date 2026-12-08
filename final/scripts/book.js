@@ -57,7 +57,7 @@ function showSpotlights(reviews) {
         const address = review.branch.toLowerCase();
         return address === "lagos" || address === "benin" || address === "abuja";
     });
-    const random = branch.sort(() => 0.5 - Math.random()).slice(0, 3);
+    const random = branch.sort(() => 0.5 - Math.random()).slice(0, 4);
         
 
     container.innerHTML = random

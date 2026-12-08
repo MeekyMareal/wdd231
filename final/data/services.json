@@ -1,0 +1,77 @@
+[
+  {
+    "icon": "images/icons/face-shave.svg",
+    "name": "Face Shave",
+    "description": "Hot towel preparation, rich lather, and a smooth straight-razor shave finished with soothing balm."
+  },
+  {
+    "icon": "images/icons/beard-trim.svg",
+    "name": "Beard Trim",
+    "description": "Precision shaping, length balancing, and crisp cheek and neckline detailing tailored to your face."
+  },
+  {
+    "icon": "images/icons/moustache-trim.svg",
+    "name": "Moustache Trim",
+    "description": "Clean edge sculpting and uniform trimming to keep your moustache neat, sharp, and well-defined."
+  },
+  {
+    "icon": "images/icons/clipper-cut.svg",
+    "name": "Clipper Cut",
+    "description": "Clean fades, buzz cuts, and tapered sides blended smoothly with a crisp razor lineup."
+  },
+  {
+    "icon": "images/icons/hair-cut.svg",
+    "name": "Hair Cut",
+    "description": "Customized scissor-and-clipper haircut tailored to your hair texture, finished with styling."
+  },
+  {
+    "icon": "images/icons/facial-massage.svg",
+    "name": "Facial & Massage",
+    "description": "Deep-cleansing facial treatment paired with a relaxing scalp, neck, and shoulder massage."
+  },
+  {
+    "icon": "images/icons/lineup.svg",
+    "name": "Lineup & Edge Up",
+    "description": "Sharp hairline, temple, and neck detailing to keep your cut clean between full sessions."
+  },
+  {
+    "icon": "images/icons/hot-towel-shave.svg",
+    "name": "Hot Towel Shave",
+    "description": "Steamed towel wraps, rich shaving cream, and a close razor finish for a calm, smooth feel."
+  },
+  {
+    "icon": "images/icons/kids-cut.svg",
+    "name": "Kids Haircut",
+    "description": "Patient, neat styling and clean finishing tailored for younger clients in a friendly chair."
+  },
+  {
+    "icon": "images/icons/scalp-treatment.svg",
+    "name": "Scalp Treatment",
+    "description": "Refreshing cleanse and nourishing massage to ease dryness and support healthy-looking hair."
+  },
+  {
+    "icon": "images/icons/beard-conditioning.svg",
+    "name": "Beard Conditioning",
+    "description": "Warm towel care and hydrating beard oil treatment to soften coarse hair and soothe skin."
+  },
+  {
+    "icon": "images/icons/fade-blend.svg",
+    "name": "Skin Fade",
+    "description": "Seamless zero-gap transition from skin to length with sharp edges and balanced volume on top."
+  },
+  {
+    "icon": "images/icons/hair-wash.svg",
+    "name": "Wash & Blowout",
+    "description": "Invigorating shampoo wash followed by blow-drying and light hold styling for daily polish."
+  },
+  {
+    "icon": "images/icons/eyebrow-trim.svg",
+    "name": "Eyebrow Grooming",
+    "description": "Careful trimming and subtle cleanup around the brows for a tidy, natural appearance."
+  },
+  {
+    "icon": "images/icons/full-grooming.svg",
+    "name": "Full Grooming Combo",
+    "description": "Complete visit combining a haircut, beard work, hot towel finish, and relaxing shoulder rub."
+  }
+]

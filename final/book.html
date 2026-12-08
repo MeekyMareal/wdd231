@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X-trim Cut Barber Shop | Precision Haircuts & Grooming</title>
+    <meta name="description"
+        content="Visit X-trim Cut Barber Shop for sharp fades, classic haircuts, beard trims, and modern grooming. Walk-ins welcome or book your appointment online today!">
+    <meta name="author" content="George Ekpo">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <script src="scripts/book.js" defer></script>
+    <link rel="icon" href="images/favicon.ico">
+    <meta property="og:title" content="X-trim Cut Barber Shop | Precision Haircuts & Grooming">
+    <meta property="og:description"
+        content="Visit X-trim Cut Barber Shop for sharp fades, classic haircuts, beard trims, and modern grooming.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://meekymareal.github.io/wdd231/project/x-trim.html">
+    <meta property="og:image" content="https://meekymareal.github.io/wdd231/project/images/og-image.webp">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans:wght@400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/medium.css">
+    <link rel="stylesheet" href="styles/large.css">
+</head>
+<body>
+<div class="hero-container">
+    <div class="hero-header">
+        <header>
+            <img src="images/logo.webp" width="24" height="24" alt="X-trim Cut Barber Shop logo" >
+            <span>X-trim Cut Barber Shop</span>
+            <button type="button" class="menubtn" id="menu" aria-label="Toggle navigation" aria-expanded="false"></button>
+        </header>
+        <nav id="nav-container">
+            <ul class="nav" id="nav">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li class="current"><a href="book.html">Book Now</a></li>
+            </ul>
+        </nav>
+    </div>
+    <main>
+        <picture class="hero">
+            <source srcset="images/large-main.webp" media="(min-width: 800px)" class="hero-image">
+            <source srcset="images/hero.webp" media="(min-width: 640px)">
+            <img src="images/small-main.webp" alt="Desktop workstation featuring multiple monitors filled with syntax-highlighted code in a code editor." fetchpriority="high">
+        </picture>
+        <div class="hero-content">
+            <p>Precision Cut. Timeless Style.</p>
+            <h1>Expert barbers delivering sharp look and confidence style</h1>
+            <a href="book.html">Book Appointment</a>
+        </div>
+</div>  
+                <p class="section-head">SCHEDULE</p>
+                <h2 class="section-head">Book an appointment with us today and have the best experience</h2>
+        <div class="grid-book">
+            <section>
+                <form method="GET" action="thankyou.html">
+                    <h2>Schedule An Appointment</h2>
+                    <label>First Name <input type="text" name="first" required autocomplete="given-name" title="Your First Name"></label>
+                    <label>Last Name <input type="text" name="last" required autocomplete="family-name" title="Your Last Name"></label>
+                    <label>Email <input type="email" name="email" required placeholder="johndoe@gmail.com"  title="Your Email" autocomplete="email"></label>
+                    <label>Phone <input type="tel" name="phone" required  autocomplete="tel" title="Your Phone Number" placeholder="+23487392794" ></label>
+            
+                    <h3>Preferred Stylist</h3>
+                    <div>
+                        <label><input type="radio" name="stylist" value="adam" checked> John Adam</label>
+                        <label><input type="radio" name="stylist" value="smith"> John Smith</label>
+                        <label><input type="radio" name="stylist" value="david"> Jessica David</label>
+                    </div>
+
+                    <h3>Type of Services</h3>
+                    <select id="services" name="service" required>
+                    <option value="" disabled selected>Select a Services ...</option>
+                    </select>
+
+                    <h3>Preferred Date</h3>
+                    <label for="appointment">Date of Appointment</label>
+                    <input type="date" name="date" id="appointment" required>
+
+                    <input type="hidden" id="timestamp" name="timestamp">
+
+                    <input type="submit" value="Book Now">
+                </form>
+            </section>
+
+            <section>
+                <div>
+                    <h3 class="review-h3">Costumer reviews</h3>
+                    <div id="reviews">
+
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+    <footer>
+        <div class="footer">
+            <div>
+                <span>X-trim Cut Barber Shop</span>
+                <p>No.5, Lagos Street, Edo, Benin City</p>
+                <p>info@X-trim.org</p>
+                <p>+234 258-0939-077</p>
+            </div>
+            <div class="socials">
+                <a href="facebook.com" target="_blank"><img src="images/facebook.svg" alt="facebook social icon" width="24" height="24" loading="lazy"> Facebook</a>
+                <a href="youtube.com" target="_blank"><img src="images/youtube.svg" alt="Youtube social Icon" width="24" height="24" loading="lazy"> Youtube</a>
+                <a href="tiktok.com" target="_blank"><img src="images/tiktok.svg" alt="tiktok social icon" width="24" height="24" loading="lazy"> Tiktok</a>
+                <a href="instagram.com" target="_blank"><img src="images/instagram.svg" alt="instagram social icon" width="24" height="24" loading="lazy"> Instagram</a>
+            </div>
+            <div class="ref">
+                <a href="references.html">Reference Link</a>
+            </div>
+        </div>
+            <div class="date">
+                <p>©<span id="currentYear"></span> — X-trim Cut Barber Shop — Nigeria</p>
+            </div>
+    </footer>
+</body>
+</html>

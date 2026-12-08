@@ -1,0 +1,135 @@
+[
+  {
+    "image": "images/clients/chinedu-okafor.webp",
+    "name": "Chinedu Okafor",
+    "branch": "Abuja",
+    "stars": "⭐⭐⭐⭐",
+    "review": "Very clean cut and neat beard lineup. Had a brief wait, but the result made up for it."
+  },
+  {
+    "image": "images/clients/amina-yusuf.webp",
+    "name": "Amina Yusuf",
+    "branch": "Abuja",
+    "stars": "⭐⭐⭐⭐",
+    "review": "Solid fade and good customer service. Will definitely book another session soon."
+  },
+  {
+    "image": "images/clients/tunde-adeyemi.webp",
+    "name": "Tunde Adeyemi",
+    "branch": "Benin",
+    "stars": "⭐⭐⭐⭐",
+    "review": "Neat environment and skilled barbers. My haircut turned out just how I described it."
+  },
+  {
+    "image": "images/clients/ngozi-eze.webp",
+    "name": "Ngozi Eze",
+    "branch": "Benin",
+    "stars": "⭐⭐⭐⭐⭐",
+    "review": "Sharpest fade I've gotten in months. The barber took his time with the lineup and hot towel finish."
+  },
+  {
+    "image": "images/clients/osahon-igbinedion.webp",
+    "name": "Osahon Igbinedion",
+    "branch": "Abuja",
+    "stars": "⭐⭐⭐",
+    "review": "Decent haircut overall, though the weekend rush meant waiting a bit longer than expected."
+  },
+  {
+    "image": "images/clients/zainab-bello.webp",
+    "name": "Zainab Bello",
+    "branch": "Lagos",
+    "stars": "⭐⭐⭐",
+    "review": "Good lineup and clean shop, just needed a little extra blending on the sides."
+  },
+  {
+    "image": "images/clients/emeka-nwosu.webp",
+    "name": "Emeka Nwosu",
+    "branch": "Benin",
+    "stars": "⭐⭐⭐⭐",
+    "review": "Great attention to hygiene and sharp finishing on the hairline. Very happy with the cut."
+  },
+  {
+    "image": "images/clients/funke-balogun.webp",
+    "name": "Funke Balogun",
+    "branch": "Abuja",
+    "stars": "⭐⭐⭐⭐⭐",
+    "review": "Super clean shop, zero wait time, and my beard trim came out symmetrical and neat."
+  },
+  {
+    "image": "images/clients/eseosa-obaseki.webp",
+    "name": "Eseosa Obaseki",
+    "branch": "Abuja",
+    "stars": "⭐⭐⭐⭐",
+    "review": "Good value for the level of care. The styling product they used smelled great and held well."
+  },
+  {
+    "image": "images/clients/ibrahim-musa.webp",
+    "name": "Ibrahim Musa",
+    "branch": "Abuja",
+    "stars": "⭐⭐⭐⭐⭐",
+    "review": "Best barbershop experience around. Friendly staff, sanitized clippers, and great attention to detail."
+  },
+  {
+    "image": "images/clients/kemi-ogunleye.webp",
+    "name": "Kemi Ogunleye",
+    "branch": "Lagos",
+    "stars": "⭐⭐⭐⭐",
+    "review": "Friendly reception and a clean, modern setup. My trim was sharp and well-balanced."
+  },
+  {
+    "image": "images/clients/uchechukwu-nnamdi.webp",
+    "name": "Uchechukwu Nnamdi",
+    "branch": "Abuja",
+    "stars": "⭐⭐⭐⭐",
+    "review": "Reliable spot for a quick, tidy haircut before the weekend. No complaints at all."
+  },
+  {
+    "image": "images/clients/efe-aghahowa.webp",
+    "name": "Efe Aghahowa",
+    "branch": "Benin",
+    "stars": "⭐⭐⭐⭐⭐",
+    "review": "Walked in looking rough and walked out feeling brand new. Definitely coming back."
+  },
+  {
+    "image": "images/clients/hauwa-abubakar.webp",
+    "name": "Hauwa Abubakar",
+    "branch": "Benin",
+    "stars": "⭐⭐⭐⭐⭐",
+    "review": "Consistent quality every single visit. The skin fade blended smoothly with no harsh lines."
+  },
+  {
+    "image": "images/clients/segun-ajayi.webp",
+    "name": "Segun Ajayi",
+    "branch": "Lagos",
+    "stars": "⭐⭐⭐⭐",
+    "review": "Nice fade and comfortable chair. Everything was handled professionally from start to finish."
+  },
+  {
+    "image": "images/clients/chioma-okonkwo.webp",
+    "name": "Chioma Okonkwo",
+    "branch": "Benin",
+    "stars": "⭐⭐⭐⭐⭐",
+    "review": "Great atmosphere and top-notch professionalism. They really listen to the exact style you ask for."
+  },
+  {
+    "image": "images/clients/osaretin-egharevba.webp",
+    "name": "Osaretin Egharevba",
+    "branch": "Lagos",
+    "stars": "⭐⭐⭐⭐",
+    "review": "Well-organized shop and attentive barber. Came out with a fresh, clean look."
+  },
+  {
+    "image": "images/clients/sadiq-suleiman.webp",
+    "name": "Sadiq Suleiman",
+    "branch": "Lagos",
+    "stars": "⭐⭐⭐",
+    "review": "Fairly neat trim and polite staff. Would visit again on a quieter weekday."
+  },
+  {
+    "image": "images/clients/bolanle-akinwumi.webp",
+    "name": "Bolanle Akinwumi",
+    "branch": "Lagos",
+    "stars": "⭐⭐⭐⭐⭐",
+    "review": "Crisp edge-up and relaxing scalp massage. Worth every naira."
+  }
+]

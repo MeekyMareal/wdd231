@@ -25,7 +25,6 @@ body {
 header {
     display: grid;
     grid-template-columns: 24px auto 44px;
-    
     column-gap: 8px;
     background-color: var(--Background);
     padding: 0.5rem;
@@ -35,8 +34,8 @@ header {
 }
 
 header img {
-    width: 100%;
-    height: auto;
+    width: 24px;
+    height: 24px;
     border-radius: 50%;
 
 }
@@ -218,8 +217,8 @@ header span {
 .reviews img {
     border-radius: 50%;
     margin-top: 1rem;
-    width: 100px;
-    height: 85px;
+    width: 40px;
+    height: 40px;
 }
 
 .rev {
@@ -271,12 +270,12 @@ header span {
     border-radius: 12px;
 }
 
-.details {
+/* .details {
     display: inline-flex;
     align-items: center;
     justify-content: center;
     color: var(--Black);
-}
+} */
 
 .figures figcaption {
     margin-top: 0.5rem;
@@ -462,9 +461,6 @@ form h3 {
 }
 
 #reviews {
-    /* display: grid;
-    grid-template-columns: 1fr;
-     */
     display: flex;
     flex-direction: row;
     flex-wrap: wrap;

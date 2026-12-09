@@ -65,7 +65,7 @@ function showSpotlights(reviews) {
             return `
                 <div class="spot-service">
                   <div>
-                    <img src="${spot.image}" width="100" height="85" alt="${spot.name} photograph" loading="lazy">
+                    <img src="${spot.image}" width="85" height="85" alt="${spot.name} photograph" loading="lazy">
                     <h3>${spot.name}</h3>
                     <p>${spot.branch} • ${spot.stars}</p>
                     <p>${spot.review}</p>

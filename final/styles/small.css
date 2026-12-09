@@ -17,30 +17,24 @@
     font-variation-settings: "GRAD" 0;
 }
 
-header {
-    background-color: transparent;
-    padding: 0.5rem;
-    text-align: center;
-    color: var(--White);
-}
-
 body {
     background-color: var(--Neutral-Background)
     
 }
 
 header {
-    background-color: transparent;
     display: grid;
     grid-template-columns: 24px auto 44px;
     align-items: center;
-    padding: 5px;
     border-bottom: 1px solid var(--Accent-Color);
     column-gap: 8px;
+    background-color: transparent;
+    padding: 0.5rem;
+    text-align: center;
+    color: var(--White);
 }
 
 header img {
-    display: block;
     width: 100%;
     height: auto;
     border-radius: 20px;
@@ -124,7 +118,6 @@ header span {
     opacity: 0.9;
     position: absolute;
     top: 170px;
-    opacity: 0.85;
     width: 100%;
     text-align: center;
     padding: 1rem;
@@ -133,9 +126,10 @@ header span {
 .hero-content a {
     text-decoration: none;
     color: var(--White);
-    background-color: var(--Background);
+    background-color: var(--Black);
     padding: 0.5rem;
     border-radius: 13px;
+    font-weight: 600;
 }
 
 .hero-content a:hover {
@@ -254,7 +248,7 @@ header span {
 .figure-home {
     margin: 0 auto;
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(1, 1fr);
     gap: 20px;
     padding: 1rem;
     max-width: 1024px;
@@ -353,6 +347,11 @@ dialog {
     grid-template-columns: 1fr;
     gap: 20px; 
     justify-content: center;
+    padding: 0.3rem;
+    border-radius: 4px;
+    font-size: 1rem;
+    margin: 0.1rem 0 1rem 0;
+    width: 100%;
 }
 
 .service-card {
@@ -363,7 +362,6 @@ dialog {
     "name"
     "description";
     text-align: center;
-    display: block;
     animation: slideUpFade 0.9s ease-out forwards;
     opacity: 0;
 }
@@ -403,7 +401,6 @@ form {
 
     h3 {
         font-size: 1rem;
-        margin: 1.5rem 0 0.3rem 0;
     }
 
     input:required {
@@ -451,7 +448,7 @@ form {
     input[type=text],
     input[type=tel],
     input[type=date],
-    input[type=email], #services {
+    input[type=email] {
         padding: 0.3rem;
         border-radius: 4px;
         font-size: 1rem;
@@ -560,7 +557,6 @@ footer a {
     padding: 0.5rem;
     border-radius: 1rem;
     text-align: center;
-    color: var(--Black);
     background-color: var(--Neutral-Background);
     max-width: 300px;
     max-height: 30px;

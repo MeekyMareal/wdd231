@@ -7,9 +7,7 @@
         display: grid;
         grid-template-columns: repeat(3, 1fr);
     }
-    #service {
     .service-card {
-        border: 2px solid var(--Accent-Color);
         display: grid;
         grid-template-areas: 
         "picture name"

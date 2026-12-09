@@ -18,7 +18,7 @@
 }
 
 body {
-    background-color: var(--Neutral-Background)
+    background-color: var(--Neutral-Background);
     
 }
 
@@ -61,7 +61,7 @@ header span {
 
 .menubtn.show::after {
     content: "\00D7";
-    font-size: 3rem;
+    font-size: 2rem;
 }
 
 .nav {
@@ -119,11 +119,12 @@ header span {
     background-color: var(--Neutral-Background);
     opacity: 0.9;
     position: absolute;
-    bottom: 170px;
     width: 100%;
     min-height: 200px;
     text-align: center;
     padding: 1rem;
+    top: 50%; 
+    transform: translateY(-50%);
 }
 
 
@@ -201,12 +202,14 @@ header span {
 
 .figure-cap {
     position: absolute;
-    bottom: 0;
-    left: 0;
-    right:20px;
-    padding: 1rem 2rem 1rem 0;
-    color: var(--White);
+    color: var(--Black);
     text-align: center;
+    left: 0; 
+    right: 0; 
+    bottom: 5%;
+    padding: 0.6rem;
+    background-color: var(--Neutral-Background);
+    border-radius: 15px;
 }
 
 .reviews {
@@ -269,13 +272,6 @@ header span {
     display: block;
     border-radius: 12px;
 }
-
-/* .details {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    color: var(--Black);
-} */
 
 .figures figcaption {
     margin-top: 0.5rem;
@@ -545,7 +541,13 @@ footer a {
     color: var(--Accent-Color);
 }
 
+.ref {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 20px;
 
+}
 .ref a {
     text-decoration: none;
     color: var(--Black);
@@ -554,7 +556,6 @@ footer a {
     text-align: center;
     background-color: var(--Neutral-Background);
     max-width: 300px;
-    max-height: 30px;
     margin-left: 2rem;
 }
 .ref a:hover {

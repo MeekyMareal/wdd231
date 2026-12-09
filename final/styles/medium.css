@@ -40,12 +40,11 @@
     }
 
     .figure-home {
-        /* display: grid; */
+        display: grid;
         grid-template-columns: repeat(2, 1fr);
     }
 
     .nav {
-        display: block;
         display: flex;
         flex-direction: row;
         justify-content: space-around;

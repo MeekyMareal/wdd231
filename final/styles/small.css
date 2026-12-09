@@ -25,19 +25,19 @@ body {
 header {
     display: grid;
     grid-template-columns: 24px auto 44px;
-    align-items: center;
-    border-bottom: 1px solid var(--Accent-Color);
+    
     column-gap: 8px;
-    background-color: transparent;
+    background-color: var(--Background);
     padding: 0.5rem;
     text-align: center;
     color: var(--White);
+    border-bottom: 1px solid var(--Neutral-Background);
 }
 
 header img {
     width: 100%;
     height: auto;
-    border-radius: 20px;
+    border-radius: 50%;
 
 }
 
@@ -45,7 +45,7 @@ header span {
     font-size: 1.2rem;
     font-weight: 500;
     color: var(--White);
-    justify-self: start;
+    justify-self: flex-start;
 }
 
 .menubtn {
@@ -62,7 +62,7 @@ header span {
 
 .menubtn.show::after {
     content: "\00D7";
-    font-size: 2rem;
+    font-size: 3rem;
 }
 
 .nav {
@@ -74,7 +74,6 @@ header span {
 }
 
 #nav-container {
-    background-color: transparent;
     margin-top: 0;
     text-align: center;
 }
@@ -85,22 +84,26 @@ header span {
 }
 
 #nav-container ul li:hover {
-    background-color: var(--Background);
-    opacity: 0.9;
-    color: var(--Black);
+    transform: scale(1.1);
 }
 
 #nav-container ul li.current {
-    background-color: var(--Background);
-    opacity: 0.9;
+    border: 2px solid var(--Accent-Color);
+    padding-top: 0.3rem;
 }
+
 
 #nav-container ul {
     list-style-type: none;
+    background-color: var(--Neutral-Background);
+    padding: 0.2rem 0;
 }
 
 #nav-container ul li {
-    padding: 0.5rem;
+    padding: 0.2rem 4rem;
+    border-radius: 15px;
+    margin: 0.5rem;
+    background-color: var(--Black) ; 
 }
 
 .hero img {
@@ -117,11 +120,13 @@ header span {
     background-color: var(--Neutral-Background);
     opacity: 0.9;
     position: absolute;
-    top: 170px;
+    bottom: 170px;
     width: 100%;
+    min-height: 200px;
     text-align: center;
     padding: 1rem;
 }
+
 
 .hero-content a {
     text-decoration: none;
@@ -130,17 +135,11 @@ header span {
     padding: 0.5rem;
     border-radius: 13px;
     font-weight: 600;
+
 }
 
 .hero-content a:hover {
     border: 2px solid var(--Black);
-}
-
-
-.hero-header {
-    position: absolute;
-    width: 100%;
-    z-index: 1000;
 }
 
 .section-home section {
@@ -320,6 +319,7 @@ dialog {
     border: 1px solid var(--Black);
     background-color: var(--Neutral-Background);
     color: var(--Black);
+    max-width: 300px;
 }
 
 
@@ -399,10 +399,6 @@ form {
     flex-direction: column;
     justify-content: center;
 
-    h3 {
-        font-size: 1rem;
-    }
-
     input:required {
         background-color: var(--Accent-Color);
         border-left-width: 7px;
@@ -456,6 +452,11 @@ form {
         margin: .1rem 0 1rem 0;
         width: 100%;
     }
+}
+
+form h3 {
+    margin: 1rem 1px 4px 0;
+    font-size: 1rem;
 }
 
 .form h2, .form span {

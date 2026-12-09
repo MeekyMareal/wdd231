@@ -307,6 +307,7 @@ header span {
 
 section {
     min-height: 400px;
+    padding: 1rem;
 }
 
 .head-text {
@@ -342,7 +343,6 @@ dialog {
 
 
 #service {
-    margin: 1rem;
     display: grid;
     grid-template-columns: 1fr;
     gap: 20px; 
@@ -390,7 +390,7 @@ dialog {
                                         /* Book Now */
 
 form {
-    margin: 1rem 7%;
+    margin: 0 auto;
     padding: 1rem 1.5rem 1rem 1rem;
     border-radius: 12px;
     border: 2px solid var(--Black);
@@ -464,13 +464,16 @@ form h3 {
 }
 
 .grid-book {
-    display:  grid;
-    grid-template-columns: 1fr;
+    margin: 0 auto;
 }
 
 #reviews {
-    display: grid;
+    /* display: grid;
     grid-template-columns: 1fr;
+     */
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
     text-align: center;
 }
 
@@ -480,9 +483,10 @@ form h3 {
 
 .spot-service {
     border: 2px solid var(--Black);
-    margin: 1rem;
+    margin: 1rem auto;
     padding: 0.5rem;
     border-radius: 15px;
+    max-width: 300px;
 }
 
 .review-h3 {

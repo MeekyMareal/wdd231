@@ -34,8 +34,8 @@
         <nav id="nav-container">
             <ul class="nav" id="nav">
                 <li><a href="index.html">Home</a></li>
-                <li class="current"><a href="services.html">Services</a></li>
-                <li><a href="book.html">Book Now</a></li>
+                <li><a href="services.html#service">Services</a></li>
+                <li class="current"><a href="book.html">Book Now</a></li>
             </ul>
         </nav>
     <main>
@@ -54,7 +54,7 @@
             <p class="section-head">SCHEDULE</p>
             <h2 class="section-head">Book an appointment with us today and have the best experience</h2>
             <div class="grid-book">
-                <section>
+                <section id="booking">
                     <form method="GET" action="thankyou.html">
                         <h2>Schedule An Appointment</h2>
                         <label>First Name <input type="text" name="first" required autocomplete="given-name" title="Your First Name"></label>
@@ -70,7 +70,7 @@
                         </div>
 
                         <h3>Type of Services</h3>
-                        <select id="services" name="service" required>
+                        <select id="services" name="service" class="option" required>
                         <option value="" disabled selected>Select a Services ...</option>
                         </select>
 

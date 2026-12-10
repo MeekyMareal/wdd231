@@ -1,6 +1,6 @@
 const hamButton = document.querySelector('#menu');
 const navBtn = document.querySelector('.nav')
-
+const isOpen = hamButton.classList.contains('show');
 hamButton.addEventListener('click', () => {
     hamButton.classList.toggle('show');
     navBtn.classList.toggle('show');

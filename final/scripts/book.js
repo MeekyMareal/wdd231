@@ -32,8 +32,8 @@ async function displayServices() {
     try {
         const services = await fetchServices();
         renderServices(services);
-    } catch (error) {
-        console.error (error.message);
+    } catch (Error) {
+        console.error (error.massage);
     }
 }
 
@@ -80,8 +80,8 @@ async function displayReviews() {
     try {
         const reviews = await fetchReviews();
         showSpotlights(reviews);
-    } catch (error) {
-        console.error(error.message);
+    } catch (Error) {
+        console.error(error.massage);
     }
 }
 

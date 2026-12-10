@@ -387,60 +387,60 @@ form {
     display: flex;
     flex-direction: column;
     justify-content: center;
+}
 
-    input:required {
-        background-color: var(--Accent-Color);
-        border-left-width: 7px;
-    }
+form label {
+    display: block;
+    font-size: 0.9rem;
+    padding-top: 0.2rem;
+}
 
-    input:focus {
-        background-color: var(--White);
-    }
-    
-    label {
-        display: block;
-        font-size: 0.9rem;
-        padding-top: 0.2rem;
-    }
-    
-    input:required:valid {
-        border: 2px solid var(--Accent-Color);
-    }
+form input:required {
+    background-color: var(--Accent-Color);
+    border-left-width: 7px;
+}
 
-    input[type=submit] {
-        color: var(--White);
-        background-color: var(--Black);
-        border: none;
-        text-align: center;
-        padding: 10px 7px;
-        width: 100%;
-        margin-top: 1rem;
-        border-radius: 15px;
-        transition: transform 0.2s ease-out 0.2s;
-    }
-    
-    input[type="radio"] {
-        width: 1rem;
-        height: 1rem;
-        vertical-align: middle;
-        text-align: left;
-    }
+form input:focus {
+    background-color: var(--White);
+}
 
-    input[type=submit]:hover {
-        transform: scale(1.1);
-    }
+form input:required:valid {
+    border: 2px solid var(--Accent-Color);
+}
 
-    input[type=text],
-    input[type=tel],
-    input[type=date],
-    input[type=email], .option {
-        padding: 0.3rem;
-        border-radius: 4px;
-        font-size: 1rem;
-        display: block;
-        margin: .1rem 0 1rem 0;
-        width: 100%;
-    }
+form input[type="text"],
+form input[type="tel"],
+form input[type="date"],
+form input[type="email"],
+form .option {
+    padding: 0.3rem;
+    border-radius: 4px;
+    font-size: 1rem;
+    display: block;
+    margin: 0.1rem 0 1rem 0;
+    width: 100%;
+}
+
+form input[type="radio"] {
+    width: 1rem;
+    height: 1rem;
+    vertical-align: middle;
+}
+
+form input[type="submit"] {
+    color: var(--White);
+    background-color: var(--Black);
+    border: none;
+    text-align: center;
+    padding: 10px 7px;
+    width: 100%;
+    margin-top: 1rem;
+    border-radius: 15px;
+    transition: transform 0.2s ease-out 0.2s;
+}
+
+form input[type="submit"]:hover {
+    transform: scale(1.1);
 }
 
 form h3 {

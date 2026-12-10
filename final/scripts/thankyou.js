@@ -7,11 +7,11 @@ hamButton.addEventListener('click', () => {
 });
 
 const formInfo = new URLSearchParams(window.location.search);
-console.log(formInfo)
-const timestamp  = formInfo.get('timestamp');
-const date = timestamp.value = new Date().toLocaleString();
-
-const submitted = document.querySelector("#date-submit").textContent = date;
+let date = formInfo.get("timestamp");
+if (date === null || date === "") {
+    date = new Date().toLocaleString();
+}
+document.querySelector("#date-submit").textContent = date;
 
 const form = document.getElementById('form');
 form.innerHTML = `

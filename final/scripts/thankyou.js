@@ -4,6 +4,8 @@ const navBtn = document.querySelector('.nav')
 hamButton.addEventListener('click', () => {
     hamButton.classList.toggle('show');
     navBtn.classList.toggle('show');
+    const isExpanded = navBtn.classList.contains('show');
+    hamButton.setAttribute('aria-expanded', isExpanded);
 });
 
 const formInfo = new URLSearchParams(window.location.search);
@@ -30,6 +32,8 @@ localStorage.setItem("visitCount", count);
 
     if (count === 1) {
         visitText.textContent = `Congratulations on your first appointment! Book 5 times to win a free hair treatment (${count}/5).`;
+    } else if (count === 2 || count === 3 || count === 4) {
+        visitText.textContent = `Book 5 times to win a free hair treatment (${count}/5).`;
     } else if (count === 5) {
         visitText.textContent = `You have just won a free hair treatment! Send "AB12" to "+23489878987" to claim.`;
     } else {

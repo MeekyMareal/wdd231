@@ -28,11 +28,16 @@
     .section1-home img {
         margin-left: 40px;
     }
-
-    .price-card {
+    #price {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
     }
+
+    .price-card {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+
     .footer {
         display: grid;
         grid-template-columns: repeat(3, 1fr);

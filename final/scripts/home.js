@@ -1,10 +1,11 @@
 const hamButton = document.querySelector('#menu');
 const navBtn = document.querySelector('.nav')
-const isOpen = hamButton.classList.contains('show');
 
 hamButton.addEventListener('click', () => {
     hamButton.classList.toggle('show');
     navBtn.classList.toggle('show');
+    const isExpanded = navBtn.classList.contains('show');
+    hamButton.setAttribute('aria-expanded', isExpanded);
 });
 
 import { price } from "../data/price.mjs";
@@ -37,9 +38,12 @@ const closeModal1 = document.querySelector('#closeModal1');
 
 const barberDetail2 = document.querySelector('#barberDetail2');
 const barberDialog2 = document.querySelector('#barber-dialog2');
+const closeModal2 = document.querySelector('#closeModal2');
 
 const barberDetail3 = document.querySelector('#barberDetail3');
 const barberDialog3 = document.querySelector('#barber-dialog3');
+const closeModal3 = document.querySelector('#closeModal3');
+
 
 barberDetail1.addEventListener("click",  () => {
     barberDialog1.showModal();

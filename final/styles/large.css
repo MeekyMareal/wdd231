@@ -1,4 +1,9 @@
 @media only screen and (min-width: 64rem) { 
+    #price {
+        display: grid;
+        grid-template-columns: repeat(1, 1fr);
+    }
+    
     .price-card {
         display: grid;
         grid-template-columns: repeat(4, 1fr);

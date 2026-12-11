@@ -4,6 +4,8 @@ const navBtn = document.querySelector('.nav')
 hamButton.addEventListener('click', () => {
     hamButton.classList.toggle('show');
     navBtn.classList.toggle('show');
+    const isExpanded = navBtn.classList.contains('show');
+    hamButton.setAttribute('aria-expanded', isExpanded);
 });
 
 async function fetchServices() {
@@ -43,8 +45,8 @@ async function displayServices() {
     try {
         const services = await fetchServices();
         renderServices(services);
-    } catch (Error) {
-        console.error (error.massage);
+    } catch (error) { 
+        console.error(error.message); 
     }
 }
 

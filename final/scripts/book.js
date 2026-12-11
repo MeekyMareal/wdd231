@@ -4,8 +4,15 @@ const navBtn = document.querySelector('.nav')
 hamButton.addEventListener('click', () => {
     hamButton.classList.toggle('show');
     navBtn.classList.toggle('show');
+    const isExpanded = navBtn.classList.contains('show');
+    hamButton.setAttribute('aria-expanded', isExpanded);
 });
 
+
+const timeInput = document.querySelector("#timestamp");
+if (timeInput) {
+    timeInput.value = new Date().toLocaleString();
+}
 
 async function fetchServices() {
     const response = await fetch("data/services.json");
@@ -17,7 +24,7 @@ async function fetchServices() {
 }
 
 function renderServices(services) {
-    const container = document.querySelector("#services");
+    const container = document.querySelector("#option");
 
     services.forEach(service => {
     const option = document.createElement("option");
@@ -31,8 +38,8 @@ async function displayServices() {
     try {
         const services = await fetchServices();
         renderServices(services);
-    } catch (Error) {
-        console.error (error.massage);
+    } catch (error) { 
+        console.error(error.message); 
     }
 }
 
@@ -79,8 +86,8 @@ async function displayReviews() {
     try {
         const reviews = await fetchReviews();
         showSpotlights(reviews);
-    } catch (Error) {
-        console.error(error.massage);
+    } catch (error) { 
+        console.error(error.message); 
     }
 }
 

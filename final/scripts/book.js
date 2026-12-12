@@ -26,7 +26,7 @@ async function fetchServices() {
 function renderServices(services) {
     const container = document.querySelector("#option");
 
-    services.forEach(service => {
+    services.forEach(function (service) {
     const option = document.createElement("option");
         option.value = service.name;
         option.textContent = service.name;
